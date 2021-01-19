@@ -8,13 +8,25 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat_EEM/Rel
 
 - **TEC Channel count**: 4
 - **Sensor Channel count**: 8
-- **Sensor**: 10k NTC thermistors read by [AD7172-2 ADC](https://www.analog.com/en/products/ad7172-2.html)
-- **Load (heater/TEC) drive**: up to 8W (+/-2A with 4V compliance) from [MAX1968 drivers](https://www.maximintegrated.com/en/products/power/power-management-ics/high-performance-pmics/MAX1968.html)
+- **Supported sensors**: read by [AD7172-2 ADC](https://www.analog.com/en/products/ad7172-2.html)
+  * symmetric ratiometric (10k NTC)
+  * single-ended ratiometric (10k NTC) - 8 measurement channels
+  * bridge single-ended ratiometric (10k NTC)
+  * 6-wire bridge
+  * cryogenic diode (requires a precise current source)
+
+- **Load (heater/TEC) drive**: 
+  * up to 8W (+/-2A with 4V compliance) from [MAX1968 drivers](https://www.maximintegrated.com/en/products/power/power-management-ics/high-performance-pmics/MAX1968.html); 
+  * up to 16W (+4A 4V) from MAX1969 drivers
 - **Form factor:** 3U module 
-- **Output connectors**: Sensor and load connect via several mini-DSUB connectors
+- **Output connectors**: Sensor and load connect via HD44 DSUB connector; DSUB to terminal block adaper is attached by default.
 - **Programming interface**: Ethernet via RJ45 connector on the front panel. USB via micro USB connector on the front panel. EEM connector via SPI
-- **Indicators** 16 front panel LEDs
-- **Power supply**: +12V DC (1.7A max) supplied either by a front-panel barrel connector, internal 100mils pin-header, or rear Molex connector (3U version only).  PoE via onboard [30W Silvertel AG5300 module](https://silvertel.com/ag5300/).
+- **Indicators** 8 front panel LEDs
+- **Power supply**: 
+  * +12V DC (4A max) supplied either by a front-panel barrel connector, 
+  * EEM - internal 100mils pin-header, 
+  * rear Molex connector  
+  * PoE via onboard [30W Silvertel AG5300 module](https://silvertel.com/ag5300/). Note that TEC driver maximum power capability cannot be achieved with PoE supply
 - **Microprocessor**: [STM332F427ZI](https://www.st.com/en/microcontrollers-microprocessors/stm32f427zi.html)
 
 
