@@ -19,8 +19,8 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat_EEM/Rel
   * up to 8W (+/-2A with 4V compliance) from [MAX1968 drivers](https://www.maximintegrated.com/en/products/power/power-management-ics/high-performance-pmics/MAX1968.html); 
   * up to 16W (+4A 4V) from MAX1969 drivers
 - **Form factor:** 3U module 
-- **Output connectors**: Sensor and load connect via HD44 DSUB connector; DSUB to terminal block adaper is attached by default.
-- **Programming interface**: Ethernet via RJ45 connector on the front panel. USB via micro USB connector on the front panel. EEM connector via SPI
+- **Output connectors**: Sensor and load connect via HD44 DSUB connector; DSUB to terminal block adapter is included by default.
+- **Programming interface**: Ethernet via RJ45 connector on the front panel. USB via the micro USB connector on the front panel. EEM connector via SPI
 - **Indicators** 8 front panel LEDs
 - **Power supply**: 
   * +12V DC (4A max) supplied either by a front-panel barrel connector, 
