@@ -7,10 +7,10 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat_EEM/Rel
 ## Overview
 
 - **TEC Channel count**: 4
-- **Sensor Channel count**: 8
+- **Sensor Channel count**: 8 (16 single-ended)
 - **Supported sensors**: read by [AD7172-2 ADC](https://www.analog.com/en/products/ad7172-2.html)
   * symmetric ratiometric (10k NTC)
-  * single-ended ratiometric (10k NTC) - 8 measurement channels
+  * single-ended ratiometric (10k NTC) - 16 measurement channels
   * bridge single-ended ratiometric (10k NTC)
   * 6-wire bridge
   * cryogenic diode (requires a precise current source)
