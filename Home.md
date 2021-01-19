@@ -30,6 +30,9 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Thermostat_EEM/Rel
 - **Microprocessor**: [STM332F427ZI](https://www.st.com/en/microcontrollers-microprocessors/stm32f427zi.html)
 
 
+Board render
+![](https://user-images.githubusercontent.com/4325054/105063162-b4755e00-5a7b-11eb-9d50-6c14735b3d90.png)
+
 # Firmware
 
 [M-Labs repository](https://git.m-labs.hk/m-labs/thermostat)
