@@ -1,4 +1,4 @@
-# Thermostat
+# Thermostat EEM
 
 4-channel temperature controller.
 
