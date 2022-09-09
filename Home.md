@@ -35,8 +35,7 @@ Board render
 
 # Firmware
 
-* Thermostat_EEM firmware with MQTT developed by QUARTIQ
-* [M-Labs repository](https://git.m-labs.hk/m-labs/thermostat)
+* [Thermostat-EEM](https://github.com/quartiq/thermostat-eem) firmware developed by QUARTIQ
 
 # Previous Versions
 
